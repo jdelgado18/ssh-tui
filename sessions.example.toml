@@ -1,0 +1,19 @@
+theme = "tokio-night"
+language = "spanish"
+connection_target = "same-terminal"
+sort_by_usage = false
+rounded_corners = true
+
+[[sessions]]
+name = "Produccion"
+host = "server.example.com"
+user = "deploy"
+port = 22
+identity_file = "~/.ssh/id_ed25519"
+description = "Servidor principal"
+usage_count = 0
+
+[[sessions]]
+name = "Desarrollo"
+host = "dev.example.com"
+user = "developer"
